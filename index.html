@@ -2,62 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Route Sync – Smart School Bus Tracking & Management</title>
-<meta name="claude:search" content="Multi-page marketing website for Route Sync, a school bus tracking and management platform for schools and parents in Karachi. Pages: home, features, how it works, for parents, for schools, safety, about and contact. Green SaaS style with a live demo link. Similar to a fleet tracking or school transport product site.">
+<title>Route Sync – Live Demo</title>
+<meta name="claude:search" content="Interactive demo of Route Sync, a school bus tracking prototype. Switch between parent, school admin and driver views, run a simulated bus trip, scan student QR IDs and watch alerts appear. Admins can add and remove students and buses, saved in the browser. GPS is simulated and all students are fictional. Looks like a green fleet-tracking dashboard.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="top"><div class="wrap">
-<a class="logo" href="#home"><svg width="36" height="36" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 8C36 8 20 25 20 47c0 27 40 62 40 62s40-35 40-62C100 25 84 8 60 8z" fill="#1F4D36"/><rect x="38" y="28" width="44" height="38" rx="8" fill="#fff"/><rect x="44" y="34" width="32" height="14" fill="#1F4D36"/><path d="M8 93C35 118 82 103 110 62" fill="none" stroke="#B87333" stroke-width="8" stroke-linecap="round"/></svg>Route Sync</a>
-<div class="links" id="nav"></div>
-</div></nav>
-
-<main>
-<div class="page" id="p-home"><div class="wrap">
-<div class="hero"><div>
-<span class="pill">Safe Journeys. Smart Tracking. Peace of Mind.</span>
-<h1>Every School Journey, One Step Safer.</h1>
-<p class="lead">Route Sync lets parents see the school bus live, confirms boarding and drop-off with QR scans, and gives schools one dashboard to run transport.</p>
-<div class="cta"><a class="btn p" href="#contact">Get Started</a><a class="btn" href="#demo">Try the live demo</a></div></div>
-<div class="mock"><svg viewBox="0 0 600 300" role="img" aria-label="Preview of a bus moving along a route to school"><path d="M40 260 C100 240 130 190 190 170 S290 210 340 190 S440 110 480 90 S540 50 560 40" fill="none" stroke="#9fb5a9" stroke-width="10" stroke-linecap="round"/><path d="M40 260 C100 240 130 190 190 170 S290 210 340 190 S440 110 480 90 S540 50 560 40" fill="none" stroke="#1F4D36" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/><circle cx="190" cy="170" r="8" fill="#fff" stroke="#1F4D36" stroke-width="3"/><circle cx="340" cy="190" r="8" fill="#fff" stroke="#1F4D36" stroke-width="3"/><rect x="546" y="26" width="28" height="28" rx="6" fill="#143525"/><g transform="translate(420 118)"><circle r="17" fill="#D9A066" stroke="#143525" stroke-width="3"/><rect x="-9" y="-6" width="18" height="12" rx="3" fill="#143525"/></g></svg>
-<div class="row"><span class="chip">Bus 1 · On the way</span><span class="chip">Boarded 8:02</span><span class="chip">ETA 12 min</span></div>
-<p class="mut" style="font-size:13px;margin-top:10px">Illustrative preview with simulated data.</p></div></div>
-<section><div class="center"><h2>One platform, three users</h2><p>Parents, schools and drivers work from the same live information.</p></div><div class="grid" data-cards="roles"></div></section>
-<section><div class="center"><h2>A day with Route Sync</h2><p>From the first pickup to the last drop-off.</p></div><div class="grid" data-cards="day"></div></section><section><div class="center"><h2>Three dashboards, built for each user</h2><p>Pick a role to see what it offers.</p></div><div class="tabs"><button type="button" id="t-parent" onclick="showDash('parent')">Parent</button><button type="button" id="t-admin" onclick="showDash('admin')">School admin</button><button type="button" id="t-driver" onclick="showDash('driver')">Driver</button></div><div style="max-width:760px;margin:0 auto" id="dash"></div></section><section><div class="center"><h2>Before and after</h2><p>What changes when school transport becomes visible.</p></div><div style="overflow-x:auto"><table class="cmp"><tr><th>Question</th><th>Today</th><th>With Route Sync</th></tr><tr><td>Where is the bus?</td><td>Phone calls and guesswork</td><td>Live map with estimated arrival</td></tr><tr><td>Did my child board?</td><td>Wait for a message from the child</td><td>Instant boarded alert</td></tr><tr><td>Who rode the bus?</td><td>Paper lists</td><td>QR scans saved to a database</td></tr><tr><td>Delays and problems</td><td>Spread by word of mouth</td><td>Alerts to parents and the school</td></tr><tr><td>Records</td><td>Hard to find later</td><td>Searchable history and reports</td></tr></table></div></section><section><div class="center"><h2>Who it’s for</h2><p>Route Sync fits anyone who runs or relies on school buses.</p></div><div class="grid" data-cards="who"></div></section><section><div class="center"><h2>Built on proven tools</h2><p>A modern stack designed to be secure and affordable.</p></div><div class="grid" data-cards="tech"></div></section><section><div class="center"><h2>Start with a pilot</h2><p>Four simple steps to see Route Sync on your own buses.</p></div><div class="grid" data-cards="pilot"></div><div class="cta" style="justify-content:center"><a class="btn p" href="#contact">Request a pilot</a><a class="btn" href="#pricing">See pricing</a></div></section><section><div class="band"><h2>See it working</h2><p>Open the interactive demo: run a simulated trip, scan student QR IDs and watch the parent and admin views update.</p><a class="btn p" href="#demo">Open the live demo</a></div></section>
-<section><div class="center"><h2>Questions</h2></div><div style="max-width:760px;margin:0 auto" data-faq></div></section>
-</div></div>
-
-<div class="page" id="p-features"><div class="wrap"><div class="ph center"><h2>Features</h2><p>Everything a school journey needs, in one connected platform.</p></div><div class="grid" data-cards="features"></div><section><div class="center"><h2>On the roadmap</h2><p>What we plan to add next.</p></div><div class="grid" data-cards="soon"></div></section><section><div class="band"><h2>Want to see these features working?</h2><p>The live demo runs a simulated trip with the parent, admin and driver views.</p><a class="btn p" href="#demo">Open the live demo</a></div></section></div></div>
-
-<div class="page" id="p-how-it-works"><div class="wrap"><div class="ph center"><h2>How it works</h2><p>Four steps from the depot to the school gate.</p></div><div class="grid" data-cards="steps"></div>
-<section><div class="card"><h3>About the GPS</h3><p>Route Sync is designed around a GPS device installed in each bus, not the driver’s personal phone. The device sends its position to a secured server, which stores the latest location and updates parents and admins. While hardware is being arranged, our demo uses clearly labelled simulated GPS.</p></div></section></div></div>
-
-<div class="page" id="p-for-parents"><div class="wrap"><div class="ph center"><h2>For parents</h2><p>Know where the bus is and that your child is safe.</p></div>
-<div class="grid"><div class="card"><h3>What you can do</h3><ul class="ck"><li>Track the bus on a live map</li><li>See the estimated arrival time</li><li>Get alerts for boarding, arrival and drop-off</li><li>Review daily attendance and past journeys</li><li>See route, driver and emergency contacts</li></ul></div>
-<div class="card"><h3>Your child’s day, step by step</h3><ul class="ck"><li>Waiting for bus</li><li>Boarded bus</li><li>On the way to school</li><li>Arrived at school</li><li>Returning home</li><li>Dropped off</li></ul></div></div>
-<section><div class="band"><h2>Peace of mind every day</h2><p>Parents only ever see their own children’s journeys.</p><a class="btn p" href="#demo">See the parent view in the demo</a></div></section></div></div>
-
-<div class="page" id="p-for-schools"><div class="wrap"><div class="ph center"><h2>For schools</h2><p>Run transport from one dashboard, with records you can rely on.</p></div><div class="grid" data-cards="school"></div>
-<section><div class="band"><h2>Start with a pilot</h2><p>Try Route Sync on one or two buses and see the difference before you decide.</p><a class="btn p" href="#contact">Talk to us</a></div></section></div></div>
-
-<div class="page" id="p-safety"><div class="wrap"><div class="ph center"><h2>Safety and privacy</h2><p>Children’s journeys are sensitive, so access is restricted by design. These are the requirements for the full version; the demo has no real security.</p></div><div class="grid" data-cards="safe"></div></div></div>
-
-<div class="page" id="p-pricing"><div class="wrap"><div class="ph center"><h2>Pricing</h2><p>Simple plans for schools. Final prices will be agreed with our pilot schools.</p></div><div class="grid"><div class="card"><h3>Starter</h3><div class="price">PKR 24,000 per bus / year</div><ul class="ck"><li>Live tracking and QR attendance</li><li>Parent, admin and driver dashboards</li><li>In-app alerts</li></ul></div><div class="card"><h3>Professional</h3><div class="price">PKR 30,000 per bus / year</div><ul class="ck"><li>Everything in Starter</li><li>Reports and analytics</li><li>Priority support</li></ul></div><div class="card"><h3>Enterprise</h3><div class="price">Custom quote</div><ul class="ck"><li>Multiple campuses</li><li>Custom integrations</li><li>Onboarding and training</li></ul></div></div><section><div class="card"><h3>GPS hardware</h3><p>Proposed one-time fee of PKR 18,000 per bus for the device and installation. All prices are planning assumptions and will be confirmed with pilot schools.</p></div></section><section><div class="band"><h2>Not sure which plan fits?</h2><p>Tell us about your school and fleet and we will suggest a pilot.</p><a class="btn p" href="#contact">Talk to us</a></div></section></div></div>
-<div class="page" id="p-about"><div class="wrap"><div class="ph center"><h2>About Route Sync</h2><p>A student-built startup from Karachi, working to make the school run safer.</p></div>
-<div class="grid"><div class="card"><h3>Our mission</h3><p>Give every parent clear, timely information about their child’s school journey, and give every school the tools to manage transport safely.</p></div>
-<div class="card"><h3>The team</h3><p>[Add team names, roles and university here]</p></div>
-<div class="card"><h3>Roadmap</h3><ul class="ck"><li>Now: working prototype with simulated GPS</li><li>Next: pilot with a Karachi school and real GPS devices</li><li>Later: push notifications, Urdu support, mobile apps</li></ul></div></div></div></div>
-
-<div class="page" id="p-contact"><div class="wrap"><div class="ph center"><h2>Bring Route Sync to your school</h2><p>Tell us about your school and we will arrange a free demo.</p></div>
-<div class="grid"><div class="card"><div><label for="f-name">Your name</label><input id="f-name" autocomplete="name"><label for="f-school">School or organisation</label><input id="f-school"><label for="f-role">I am a</label><select id="f-role"><option>School administrator</option><option>Parent</option><option>Transport coordinator</option><option>Other</option></select><label for="f-msg">Message</label><textarea id="f-msg"></textarea>
-<div class="row"><button class="btn p" type="button" onclick="sendMsg('wa')">Send on WhatsApp</button><button class="btn" type="button" onclick="sendMsg('mail')">Send by email</button></div><p class="msg" id="f-out" role="status"></p></div></div>
-<div class="card"><h3>Details</h3><p>Karachi, Pakistan</p><p style="margin-top:8px">Phone / WhatsApp: <span id="c-ph">to be added</span></p><p style="margin-top:8px">Email: <span id="c-em">to be added</span></p></div></div></div></div>
-<div class="page" id="p-demo"><iframe title="Route Sync live demo" src="demo/index.html" style="display:block;width:100%;height:calc(100vh - 72px);border:0"></iframe></div>
-</main>
-
-<footer><div class="wrap"><span><a href="#home">Home</a><a href="#features">Features</a><a href="#safety">Safety</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></span><span>© 2026 Route Sync · Student project prototype</span></div></footer>
-
-<script src="script.js"></script>
+<header><b>Route Sync</b><span>Safe Journeys. Smart Tracking. Peace of Mind.</span><span class="sim">SIMULATED GPS · fictional students</span></header>
+<div class="shell"><nav id="tabs"></nav>
+<main id="app"></main></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+<script src="features.js"></script>
 </body>
 </html>
